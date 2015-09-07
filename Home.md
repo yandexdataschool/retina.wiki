@@ -1,6 +1,7 @@
 Welcome to the retina wiki!
 
-To make changes go to ExecuteRetina.cpp
+To make changes go to ExecuteRetina.cpp.
+
 Grid is a framework to emulate multi dimensions.
 As a parameter it takes set of dimension, each dimension represented by vector<double> points in grid.
 Second parameter is function that from vector<double>vc where vc[0] from first dimension, vc[1] from second ... generates object that you need to use.
