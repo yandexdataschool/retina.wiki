@@ -10,7 +10,7 @@ Second parameter is a function that generates object from vector<double>vc where
 
 Algorithms consists from two parts:
 
-`FindTracks` defines function that finds track parameters from event. Two possible solution created for this retinaProjectionTrackRestore and retinaFullTrackRestore. Parameters of this functions is, event `EventInfo&`, optimization algorithm `IOptimization*` and retina sharpness coefficient. 
+`FindTracks` defines function that finds track parameters from event. Two possible solution created for this retinaProjectionTrackRestore and retinaFullTrackRestore. Parameters of this functions is, event `EventInfo`, optimization algorithm `IOptimization*` and retina sharpness coefficient. 
 `retinaProjectionTrackRestore` and `retinaFullTrackRestore` returns set of restored tracks `std::vector<TrackPure>.`  
 
 `FindPoints` is a function that for hits and track parameters, assign hits to tracks. Example is `findHits` function that have `EventInfo` and `std::vector<TrackPure>` and returns sets of hits `std::vector<Track>` each contains 3 closest points from event.
