@@ -1,0 +1,1 @@
+Home page about of LHCb project in pattern recognition
