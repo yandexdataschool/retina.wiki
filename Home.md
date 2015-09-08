@@ -6,7 +6,7 @@ Grid is a framework to emulate multi dimensions.
 As a parameter it takes set of dimension, each dimension represented by vector<double> boarder points in the grid.
 Second parameter is a function that generates object from vector<double>vc where vc[0] from first dimension, vc[1] from second dimension and etc.
 
-['IOptimization'](https://github.com/yandexdataschool/retina/blob/master/src/optimizations/IOptimization.h) is a template interface that optimize function Arg -> double. Example is ['GridOptimization'](https://github.com/yandexdataschool/retina/blob/master/src/optimizations/GridOptimization.h).
+[`IOptimization`](https://github.com/yandexdataschool/retina/blob/master/src/optimizations/IOptimization.h) is a template interface that optimize `std::function<double(Arg)> function`. Example is ['GridOptimization'](https://github.com/yandexdataschool/retina/blob/master/src/optimizations/GridOptimization.h).
 
 Algorithms consists from two parts
 `
