@@ -9,6 +9,6 @@ Second parameter is a function that generates object from vector<double>vc where
 [`IOptimization`](https://github.com/yandexdataschool/retina/blob/master/src/optimizations/IOptimization.h) is a template interface that optimize `std::function<double(Arg)> function`. Example is [`GridOptimization`](https://github.com/yandexdataschool/retina/blob/master/src/optimizations/GridOptimization.h).
 
 Algorithms consists from two parts
-FindTracks defines function that finds track parameters from event. Two possible solution created for this retinaProjectionTrackRestore and retinaFullTrackRestore. Both of them are accepting pointer to `IOptimization*` as a way to find tracks parameters.
+`FindTracks` defines function that finds track parameters from event. Two possible solution created for this retinaProjectionTrackRestore and retinaFullTrackRestore. Both of them are accepting pointer to `IOptimization*` as a way to find tracks parameters.
 
-FindPoints is a function that for hits and track parameters, assign hits to tracks. Example is findHits function assign for each track 3 closest points from event.
+`FindPoints` is a function that for hits and track parameters, assign hits to tracks. Example is findHits function assign for each track 3 closest points from event.
