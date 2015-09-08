@@ -14,13 +14,13 @@ FindTracks defines function that finds track parameters from event. Two possible
 FindPoints is a function that for hits and track parameters, assign hits to tracks. Example is findHits function assign for each track 3 closest points from event.
 
 `
-auto findTracks = std::bind(retinaProjectionTrackRestore, 
-  std::placeholders::_1, 
-  optimization.get(), 
-  retina_sharpness
+auto findTracks = std::bind(retinaProjectionTrackRestore, <br>
+  std::placeholders::_1, <br>
+  optimization.get(), <br>
+  retina_sharpness <br>
 );
 auto findPoints = std::bind(
-  findHits, 
+  findHits, <br>
   std::placeholders::_1, 
   std::placeholders::_2
 );
