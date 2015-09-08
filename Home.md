@@ -12,18 +12,3 @@ Algorithms consists from two parts
 FindTracks defines function that finds track parameters from event. Two possible solution created for this retinaProjectionTrackRestore and retinaFullTrackRestore. Both of them are accepting pointer to `IOptimization*` as a way to find tracks parameters.
 
 FindPoints is a function that for hits and track parameters, assign hits to tracks. Example is findHits function assign for each track 3 closest points from event.
-
-`
-auto findTracks = std::bind(retinaProjectionTrackRestore, <br>
-  std::placeholders::_1, <br>
-  optimization.get(), <br>
-  retina_sharpness <br>
-);
-auto findPoints = std::bind(
-  findHits, <br>
-  std::placeholders::_1, 
-  std::placeholders::_2
-);
-`
-
- 
