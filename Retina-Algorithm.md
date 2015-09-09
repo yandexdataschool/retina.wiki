@@ -1,5 +1,3 @@
-Welcome to the retina wiki!
-
 To make changes go to [ExecuteRetina.cpp](https://github.com/yandexdataschool/retina/blob/master/src/ExecuteRetina.cpp).
 
 Algorithms consists from two parts:
