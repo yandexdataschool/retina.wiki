@@ -13,3 +13,4 @@ For example `trackProjectionGenerator` generate `TrackProjection` using first di
 
 `GridOptimization<Arg>(grid)` - is instance of IOptimization that takes grid of `Arg` as a space where to search for local maximums. 
 
+As a function to find tracks `std::bind(retinaProjectionTrackRestore, std::placeholders::_1, optimization.get(), 1e3)` used first parameter is `EventInfo&`, second parameter is instance of IOptimization to find local maximums, third is retina sharpness coefficient.
