@@ -10,7 +10,7 @@ First of all dimension that will be used in grid. `generateUniformDimension(min,
 Grid generate N dimensional space of every possible combination of point from first dimension, and point from second dimension, and point from third dimension and etc. In this case there is only two dimensions.
 `Grid<Arg> grid(dim, generator);`
 generator is a function that generate object of type `Arg` from point in N dimensional space. 
-For example `trackProjectionGenerator` generate `TrackProjection` using first dimension as `x0`, second dimension as `y0`.
+For example `trackProjectionGenerator` generate `TrackProjection` using first dimension as `x0`, second dimension as `dx`.
 
 `GridOptimization<Arg>(grid)` - is instance of IOptimization that takes grid of `Arg` as a space where to search for local maximums. 
 
