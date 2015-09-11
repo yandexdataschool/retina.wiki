@@ -1,4 +1,5 @@
 Here is step-by-step explanation of retina algorithm properties
+
 First of all dimension that will be used in grid. `generateUniformDimension(min, max, resolution)` creates uniformed vector of `resolution` number of points from `min` to `max`.
 `
   const std::vector<std::vector<double> > dim = {
